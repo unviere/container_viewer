@@ -26,7 +26,7 @@ public class ChiseledBookshelfMenu extends AbstractContainerMenu {
         this.bookshelfPos = bookshelfPos;
 
         for (int i = 0; i < 6; i++) {
-            addSlot(new Slot(bookshelf, i, 8 + i * 18, 18) {
+            addSlot(new Slot(bookshelf, i, 8 + i * 18, 18, Slot.Section.CONTAINER) {
 
                 @Override
                 public boolean mayPlace(ItemStack stack) {
@@ -42,7 +42,7 @@ public class ChiseledBookshelfMenu extends AbstractContainerMenu {
         }
 
         for (int i = 0; i < 3; i++) {
-            addSlot(new Slot(barrierContainer, i, 8 + (i + 6) * 18, 18) {
+            addSlot(new Slot(barrierContainer, i, 8 + (i + 6) * 18, 18, Slot.Section.CONTAINER) {
 
                 @Override
                 public boolean mayPlace(ItemStack stack) {
@@ -58,12 +58,12 @@ public class ChiseledBookshelfMenu extends AbstractContainerMenu {
 
         for (int row = 0; row < 3; row++) {
             for (int column = 0; column < 9; column++) {
-                addSlot(new Slot(playerInventory, column + row * 9 + 9, 8 + column * 18, 51 + row * 18));
+                addSlot(new Slot(playerInventory, column + row * 9 + 9, 8 + column * 18, 51 + row * 18, Slot.Section.INVENTORY));
             }
         }
 
         for (int column = 0; column < 9; column++) {
-            addSlot(new Slot(playerInventory, column, 8 + column * 18, 109));
+            addSlot(new Slot(playerInventory, column, 8 + column * 18, 109, Slot.Section.HOTBAR));
         }
     }
 

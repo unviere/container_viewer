@@ -55,7 +55,7 @@ public class ContainerViewer implements ModInitializer {
 										bookshelfEntity,
 										blockPos
 								),
-						Component.literal("Chiseled bookshelf")
+						Component.literal("Chiseled Bookshelf")
 				);
 
 				player.openMenu(provider);
